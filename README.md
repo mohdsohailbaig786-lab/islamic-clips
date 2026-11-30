@@ -123,3 +123,5 @@ The 25 suitable but unselected originals and all unselected preview/design paths
 ## QA record
 
 All 102 entries loaded and advanced their render clocks in the functional sweep, with no captured runtime errors. Pause held the clock; forward seek reached the corresponding GPU time; replay reset; loop-off stopped; local Nastaliq loaded and Roman Urdu captions worked. Identified fixes include portrait cropping, over-wide water highlights/masks, duplicate CSS/GPU overlays, context-loss recovery/status, forward seek synchronization, demo ending label, serial demo loading, image-load timeout, thumbnail payload, empty-search wording and an ineffective quality-resolution toggle. These checks do not certify a bug-free site on every device.
+
+Additional mobile QA: all 17 filters returned six entries at 390px. Portrait content is top-aligned and vertically scrollable rather than clipped above the viewport. A forced WebGL context-loss test retained changing CSS camera transforms without duplicate canvases. Search also accepts the visible clip ID. Real device testing is still required.
