@@ -1,0 +1,1206 @@
+{
+  "source": "mohdsohailbaig786-lab/image-library",
+  "commit": "76f344530d49eea8b5860a1610c8f31f22379a84",
+  "imagePaths": 271,
+  "distinctGitBlobs": 263,
+  "selected": [
+    {
+      "source": "images/stock-001.jpg",
+      "file": "assets/library/lib-001.jpg",
+      "sha": "7988ec1bb5b1631ee6166bd8446e93aada25b34a"
+    },
+    {
+      "source": "images/stock-004.jpg",
+      "file": "assets/library/lib-002.jpg",
+      "sha": "6b22523bb2928de8e817864db1f806d0af871ca9"
+    },
+    {
+      "source": "images/stock-011.jpg",
+      "file": "assets/library/lib-003.jpg",
+      "sha": "cfff07d55e49da54bb5757b93cf8c6af431fcc8d"
+    },
+    {
+      "source": "images/stock-015.jpg",
+      "file": "assets/library/lib-004.jpg",
+      "sha": "064f08b88c144f05b80b79c5fea7ddc788579cd6"
+    },
+    {
+      "source": "images/stock-016.jpg",
+      "file": "assets/library/lib-005.jpg",
+      "sha": "7317c5f58d0297511ac4ce659a3908f2dbe6c4c5"
+    },
+    {
+      "source": "images/stock-021.jpg",
+      "file": "assets/library/lib-006.jpg",
+      "sha": "2a9ccd81733fa05032b1af88752ab58a6040b11b"
+    },
+    {
+      "source": "images/stock-014.jpg",
+      "file": "assets/library/lib-007.jpg",
+      "sha": "78d2a63a40ff95b19a325719803dea28c26ca93d"
+    },
+    {
+      "source": "images/stock-032.jpg",
+      "file": "assets/library/lib-008.jpg",
+      "sha": "7ba1c99a795a0e27bdf9647d51b1989e8bffac19"
+    },
+    {
+      "source": "images/stock-029.jpg",
+      "file": "assets/library/lib-009.jpg",
+      "sha": "fea134a4ffac3fbf7e5e57ac941d750c35b2b8c2"
+    },
+    {
+      "source": "images/stock-026.jpg",
+      "file": "assets/library/lib-010.jpg",
+      "sha": "d00ad8dcf3041daa067736469dd2e18dad529cf0"
+    },
+    {
+      "source": "images/stock-006.jpg",
+      "file": "assets/library/lib-011.jpg",
+      "sha": "0749d8d52935b611313ec94bcebf5f3a535d41b9"
+    },
+    {
+      "source": "images/stock-033.jpg",
+      "file": "assets/library/lib-012.jpg",
+      "sha": "1bb9a47a4a5efc40d487162aaa59388a56ebd6ee"
+    },
+    {
+      "source": "assets/purani/photo-91837d5b.jpg",
+      "file": "assets/library/lib-013.jpg",
+      "sha": "34fe5f7d5be9dc33c8ca076d4d3b509241419e24"
+    },
+    {
+      "source": "assets/purani/photo-a0db5a5c.jpg",
+      "file": "assets/library/lib-014.jpg",
+      "sha": "8b4beede69ced851eadc8befdeb29c1782ee5711"
+    },
+    {
+      "source": "assets/purani/photo-b435a9d9.jpg",
+      "file": "assets/library/lib-015.jpg",
+      "sha": "98deb7242a97b1ce48fef41ed905bfc6caa71c70"
+    },
+    {
+      "source": "assets/purani/photo-d7897b9f.jpg",
+      "file": "assets/library/lib-016.jpg",
+      "sha": "4821eb1e5f6dfac55ffd4caa1a3b788d536c1aa1"
+    },
+    {
+      "source": "assets/purani/photo-eedab213.jpg",
+      "file": "assets/library/lib-017.jpg",
+      "sha": "2e53171d4365df6ff84fa817e7d491efc3e78b67"
+    },
+    {
+      "source": "images/stock-042.jpg",
+      "file": "assets/library/lib-018.jpg",
+      "sha": "0d9477d9bf31cbda7f64994ece2d2d6ad7e2fa3b"
+    },
+    {
+      "source": "images/stock-002.jpg",
+      "file": "assets/library/lib-019.jpg",
+      "sha": "4f992bb96ca70c2fc33ded9188398828a5131f98"
+    },
+    {
+      "source": "images/stock-025.jpg",
+      "file": "assets/library/lib-020.jpg",
+      "sha": "317e361aa786214e91be856f235b3665b42702a4"
+    },
+    {
+      "source": "images/stock-027.jpg",
+      "file": "assets/library/lib-021.jpg",
+      "sha": "5575c6dc25010648574189f35ab0de30b0e24d31"
+    },
+    {
+      "source": "images/stock-038.jpg",
+      "file": "assets/library/lib-022.jpg",
+      "sha": "33ccbfa9bcc03dc07e6f0ca66b17d9d44b7bd91f"
+    },
+    {
+      "source": "assets/purani/photo-a9d42b27.jpg",
+      "file": "assets/library/lib-023.jpg",
+      "sha": "ff20ed4b6e1bf8e72909f7fdddb3ff6d480301c2"
+    },
+    {
+      "source": "images/stock-028.jpg",
+      "file": "assets/library/lib-024.jpg",
+      "sha": "8654d6f01cb94d6433cbb86286f079e06609606a"
+    },
+    {
+      "source": "assets/purani/photo-19a80ef0.jpg",
+      "file": "assets/library/lib-025.jpg",
+      "sha": "ebcb5d4c613fcc0ab3ce8dd5b7fe7e880368b6d9"
+    },
+    {
+      "source": "assets/purani/photo-2c373df0.jpg",
+      "file": "assets/library/lib-026.jpg",
+      "sha": "eb8b26887db0ffd729209a2ab05ff22eeef69e87"
+    },
+    {
+      "source": "images/photo-f7bc8986.jpg",
+      "file": "assets/library/lib-027.jpg",
+      "sha": "61d906338ef252b36745c9b39a755979c9abe8d0"
+    },
+    {
+      "source": "images/stock-055.jpg",
+      "file": "assets/library/lib-028.jpg",
+      "sha": "d18a0ef8ab394236d976abe375ccf4749480f224"
+    },
+    {
+      "source": "images/stock-056.jpg",
+      "file": "assets/library/lib-029.jpg",
+      "sha": "8428783d268d36f5ada4045e1c9486ca5c234397"
+    },
+    {
+      "source": "images/stock-060.jpg",
+      "file": "assets/library/lib-030.jpg",
+      "sha": "f4afc1c96ae460a507795b5f57498422ca158464"
+    },
+    {
+      "source": "assets/purani/photo-4f3a3ac7.jpg",
+      "file": "assets/library/lib-031.jpg",
+      "sha": "a7e1e707d62713f96b1493e66ef9b0a427f41b40"
+    },
+    {
+      "source": "assets/purani/photo-ca096ac0.jpg",
+      "file": "assets/library/lib-032.jpg",
+      "sha": "677587247ece86c9d2baf11e2b5759761a9ddb28"
+    },
+    {
+      "source": "images/stock-012.jpg",
+      "file": "assets/library/lib-033.jpg",
+      "sha": "6816a4d8a6e5e5698d1d56800e76826fd4a00936"
+    },
+    {
+      "source": "images/stock-013.jpg",
+      "file": "assets/library/lib-034.jpg",
+      "sha": "104fd7d4b75717d8c4c8db36dd119cc8c97afff3"
+    },
+    {
+      "source": "images/stock-022.jpg",
+      "file": "assets/library/lib-035.jpg",
+      "sha": "61e9eda7a273c9f34423ed016d52a86402a3f45a"
+    },
+    {
+      "source": "images/stock-035.jpg",
+      "file": "assets/library/lib-036.jpg",
+      "sha": "6f39c0b95423f845e8aad2a45cf1c6368f0677bf"
+    },
+    {
+      "source": "images/stock-040.jpg",
+      "file": "assets/library/lib-037.jpg",
+      "sha": "83f38552fa83e43c3bd092a6e7811bf1c6be10f2"
+    },
+    {
+      "source": "images/stock-043.jpg",
+      "file": "assets/library/lib-038.jpg",
+      "sha": "19b1f07deb1b3d6ee2aec30cb61a387b4d50b8ea"
+    },
+    {
+      "source": "images/stock-044.jpg",
+      "file": "assets/library/lib-039.jpg",
+      "sha": "f11da8662c088f82eb9b5894e7c63c92f6e69614"
+    },
+    {
+      "source": "images/stock-050.png",
+      "file": "assets/library/lib-040.jpg",
+      "sha": "ae6935b1f938e3a88d5a4a0fa90201fbd99964bf"
+    },
+    {
+      "source": "images/stock-053.jpg",
+      "file": "assets/library/lib-041.jpg",
+      "sha": "05350fff2f015d426c05dc635e12dcd236e9bece"
+    },
+    {
+      "source": "images/stock-024.jpg",
+      "file": "assets/library/lib-042.jpg",
+      "sha": "7b8395c22898185a8f7c3a559563fa17e78510b9"
+    },
+    {
+      "source": "images/stock-003.jpg",
+      "file": "assets/library/lib-043.jpg",
+      "sha": "99c1df3a0366281334032930b4f11132cb2e8b17"
+    },
+    {
+      "source": "images/stock-037.jpg",
+      "file": "assets/library/lib-044.jpg",
+      "sha": "2f834cc11582ed59cdb84304528fe441a0e7305a"
+    },
+    {
+      "source": "images/stock-052.jpg",
+      "file": "assets/library/lib-045.jpg",
+      "sha": "f65018d1ee8a7dfedd711763fa96d3382a382206"
+    },
+    {
+      "source": "images/stock-047.jpg",
+      "file": "assets/library/lib-046.jpg",
+      "sha": "f0cca5b8e4563edac166c8334c813876165d1c5b"
+    },
+    {
+      "source": "images/stock-030.jpg",
+      "file": "assets/library/lib-047.jpg",
+      "sha": "29aea214e2b62cd93a3ad7031c17530d18b8092e"
+    },
+    {
+      "source": "images/stock-048.jpg",
+      "file": "assets/library/lib-048.jpg",
+      "sha": "de5f61932ad68208ce34e80a85598d3b4c91b207"
+    },
+    {
+      "source": "images/stock-064.jpg",
+      "file": "assets/library/lib-049.jpg",
+      "sha": "67aa3479a397298fb735a94d4c65b0797952200d"
+    },
+    {
+      "source": "images/stock-069.jpg",
+      "file": "assets/library/lib-050.jpg",
+      "sha": "cd0a563def3765519a209b9352c271bbf4759586"
+    },
+    {
+      "source": "images/stock-051.jpg",
+      "file": "assets/library/lib-051.jpg",
+      "sha": "678ca9e6cad91b5d02c69b8549dab2e7b780076d"
+    },
+    {
+      "source": "images/stock-049.jpg",
+      "file": "assets/library/lib-052.jpg",
+      "sha": "8f17abcaaada7adc663bded6547a6282669b85b4"
+    },
+    {
+      "source": "images/stock-036.jpg",
+      "file": "assets/library/lib-053.jpg",
+      "sha": "463d3337ca40bcff7d37364b882385fb0248b79b"
+    },
+    {
+      "source": "images/stock-045.jpg",
+      "file": "assets/library/lib-054.jpg",
+      "sha": "d6fa3e764421c1628d5d47db8fbf4483a394ebfc"
+    },
+    {
+      "source": "images/stock-007.jpg",
+      "file": "assets/library/lib-055.jpg",
+      "sha": "74f60a6431e6d89cefef771c414eb25d9085a384"
+    },
+    {
+      "source": "images/stock-023.jpg",
+      "file": "assets/library/lib-056.jpg",
+      "sha": "1420e23eca9be9a5b2d8e606aef0d5dc5c3f2ddc"
+    },
+    {
+      "source": "images/stock-031.jpg",
+      "file": "assets/library/lib-057.jpg",
+      "sha": "90a51a13e82e3c2ed541c531990d75e101ce15bb"
+    },
+    {
+      "source": "images/stock-034.jpg",
+      "file": "assets/library/lib-058.jpg",
+      "sha": "4db7251a808fc68a69b82d043a1610db3c0b3b90"
+    },
+    {
+      "source": "images/stock-046.jpg",
+      "file": "assets/library/lib-059.jpg",
+      "sha": "5d0d37aa78c09fa618b94f3a5cac653156349413"
+    },
+    {
+      "source": "images/stock-062.jpg",
+      "file": "assets/library/lib-060.jpg",
+      "sha": "509c92ace588bf137af5f6e8fdc6816761e68407"
+    },
+    {
+      "source": "assets/purani/photo-0b48678e.jpg",
+      "file": "assets/library/lib-061.jpg",
+      "sha": "99a1254df8ae185ec0e5856be744135942823fcd"
+    },
+    {
+      "source": "assets/purani/photo-3231bb2d.jpg",
+      "file": "assets/library/lib-062.jpg",
+      "sha": "14884c0f282ab8d526947fc43363729466724b26"
+    },
+    {
+      "source": "images/stock-008.jpg",
+      "file": "assets/library/lib-063.jpg",
+      "sha": "b52fb37fd8061d3ea351989a3d09eabd787cfec2"
+    },
+    {
+      "source": "images/stock-010.jpg",
+      "file": "assets/library/lib-064.jpg",
+      "sha": "305cb833f8ba9e0e549975fb94ad5c3bb8613a0b"
+    },
+    {
+      "source": "images/stock-054.jpg",
+      "file": "assets/library/lib-065.jpg",
+      "sha": "8b1b76cddaf458f39d3f33ac0b66c150408cb7f4"
+    },
+    {
+      "source": "images/stock-077.jpg",
+      "file": "assets/library/lib-066.jpg",
+      "sha": "1f62aeabb76c3a5cc7fc827421dfdb62a878253a"
+    },
+    {
+      "source": "assets/purani/photo-4266be38.jpg",
+      "file": "assets/library/lib-067.jpg",
+      "sha": "022b9babc6b68a038d5baab8cd86c4168216ebce"
+    },
+    {
+      "source": "assets/purani/photo-46f097c9.jpg",
+      "file": "assets/library/lib-068.jpg",
+      "sha": "ff6446575abffe11dbad8d8779b6007249ecfc67"
+    },
+    {
+      "source": "assets/purani/photo-54b5f691.jpg",
+      "file": "assets/library/lib-069.jpg",
+      "sha": "59c81ece629abbc5adc62f71ee6b5b4c1b0594ba"
+    },
+    {
+      "source": "assets/purani/photo-a714fcfe.jpg",
+      "file": "assets/library/lib-070.jpg",
+      "sha": "6e87389872a90990fa68794ac608c545b05c8196"
+    },
+    {
+      "source": "assets/purani/photo-55233b59.jpg",
+      "file": "assets/library/lib-071.jpg",
+      "sha": "ad0cbe8a903153ca6c56e8282fdab2d070f2d237"
+    },
+    {
+      "source": "images/stock-061.jpg",
+      "file": "assets/library/lib-072.jpg",
+      "sha": "0390f3b9c94b3df47cfe37abd282202f2aec14d4"
+    }
+  ],
+  "photoAudit": [
+    {
+      "path": "assets/purani/photo-02c602df.jpg",
+      "use": false,
+      "why": "Sacred-figure-themed poster; people/animals"
+    },
+    {
+      "path": "assets/purani/photo-0b48678e.jpg",
+      "use": true,
+      "tag": "street"
+    },
+    {
+      "path": "assets/purani/photo-10bf0bea.jpg",
+      "use": false,
+      "why": "Decorative frame, not a scene photograph"
+    },
+    {
+      "path": "assets/purani/photo-19a80ef0.jpg",
+      "use": true,
+      "tag": "dome"
+    },
+    {
+      "path": "assets/purani/photo-1d914ae2.jpg",
+      "use": false,
+      "why": "People and animals"
+    },
+    {
+      "path": "assets/purani/photo-2c373df0.jpg",
+      "use": true,
+      "tag": "dome"
+    },
+    {
+      "path": "assets/purani/photo-3231bb2d.jpg",
+      "use": true,
+      "tag": "street"
+    },
+    {
+      "path": "assets/purani/photo-422efe0c.jpg",
+      "use": false,
+      "why": "Human figure and embedded text"
+    },
+    {
+      "path": "assets/purani/photo-4266be38.jpg",
+      "use": true,
+      "tag": "sword"
+    },
+    {
+      "path": "assets/purani/photo-46f097c9.jpg",
+      "use": true,
+      "tag": "sword"
+    },
+    {
+      "path": "assets/purani/photo-4758dd58.jpg",
+      "use": false,
+      "why": "Human figure"
+    },
+    {
+      "path": "assets/purani/photo-4f3a3ac7.jpg",
+      "use": true,
+      "tag": "interior"
+    },
+    {
+      "path": "assets/purani/photo-54783fd8.jpg",
+      "use": false,
+      "why": "Human arm/hand fragment; conservative exclusion"
+    },
+    {
+      "path": "assets/purani/photo-54b5f691.jpg",
+      "use": true,
+      "tag": "bow"
+    },
+    {
+      "path": "assets/purani/photo-55233b59.jpg",
+      "use": true,
+      "tag": "sword"
+    },
+    {
+      "path": "assets/purani/photo-5532c893.jpg",
+      "use": false,
+      "why": "Visible hooded human face"
+    },
+    {
+      "path": "assets/purani/photo-7f5f2773.jpg",
+      "use": false,
+      "why": "Human hands/figure fragment; conservative exclusion"
+    },
+    {
+      "path": "assets/purani/photo-91837d5b.jpg",
+      "use": true,
+      "tag": "mountain"
+    },
+    {
+      "path": "assets/purani/photo-92b558c5.jpg",
+      "use": false,
+      "why": "Human figure"
+    },
+    {
+      "path": "assets/purani/photo-9c14fd06.jpg",
+      "use": false,
+      "why": "Animals/camels"
+    },
+    {
+      "path": "assets/purani/photo-a0db5a5c.jpg",
+      "use": true,
+      "tag": "mountain"
+    },
+    {
+      "path": "assets/purani/photo-a714fcfe.jpg",
+      "use": true,
+      "tag": "bow"
+    },
+    {
+      "path": "assets/purani/photo-a9bae5b8.jpg",
+      "use": false,
+      "why": "Human figure"
+    },
+    {
+      "path": "assets/purani/photo-a9d42b27.jpg",
+      "use": true,
+      "tag": "golden-sea"
+    },
+    {
+      "path": "assets/purani/photo-b435a9d9.jpg",
+      "use": true,
+      "tag": "valley"
+    },
+    {
+      "path": "assets/purani/photo-be3af785.jpg",
+      "use": false,
+      "why": "Visible hooded human figure/face"
+    },
+    {
+      "path": "assets/purani/photo-ca096ac0.jpg",
+      "use": true,
+      "tag": "room"
+    },
+    {
+      "path": "assets/purani/photo-d7897b9f.jpg",
+      "use": true,
+      "tag": "valley"
+    },
+    {
+      "path": "assets/purani/photo-eedab213.jpg",
+      "use": true,
+      "tag": "road"
+    },
+    {
+      "path": "assets/purani/photo-ffb9868b.jpg",
+      "use": false,
+      "why": "Human figure"
+    },
+    {
+      "path": "images/photo-1f6bb8c0.jpg",
+      "use": false,
+      "why": "Logo/icon, not a scene photograph"
+    },
+    {
+      "path": "images/photo-482106ec.jpg",
+      "use": false,
+      "why": "Game icon; unsuitable channel aesthetic"
+    },
+    {
+      "path": "images/photo-974e4e7f.jpg",
+      "use": false,
+      "why": "Decorative frame, not a scene photograph"
+    },
+    {
+      "path": "images/photo-a7a5ae61.jpg",
+      "use": false,
+      "why": "Decorative template, not a scene photograph"
+    },
+    {
+      "path": "images/photo-f7bc8986.jpg",
+      "use": true,
+      "tag": "arch"
+    },
+    {
+      "path": "images/stock-001.jpg",
+      "use": true,
+      "tag": "desert-stars"
+    },
+    {
+      "path": "images/stock-002.jpg",
+      "use": true,
+      "tag": "lake-stars"
+    },
+    {
+      "path": "images/stock-003.jpg",
+      "use": true,
+      "tag": "night-landscape"
+    },
+    {
+      "path": "images/stock-004.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-005.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-006.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-007.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-008.jpg",
+      "use": true,
+      "tag": "snow-house"
+    },
+    {
+      "path": "images/stock-009.jpg",
+      "use": true,
+      "tag": "night-road"
+    },
+    {
+      "path": "images/stock-010.jpg",
+      "use": true,
+      "tag": "empty-house"
+    },
+    {
+      "path": "images/stock-011.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-012.jpg",
+      "use": true,
+      "tag": "amber-sky"
+    },
+    {
+      "path": "images/stock-013.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-014.jpg",
+      "use": true,
+      "tag": "clouds"
+    },
+    {
+      "path": "images/stock-015.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-016.jpg",
+      "use": true,
+      "tag": "moon"
+    },
+    {
+      "path": "images/stock-017.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-018.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-019.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-020.jpg",
+      "use": true,
+      "tag": "night-road"
+    },
+    {
+      "path": "images/stock-021.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-022.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-023.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-024.jpg",
+      "use": true,
+      "tag": "night-city"
+    },
+    {
+      "path": "images/stock-025.jpg",
+      "use": true,
+      "tag": "night-coast"
+    },
+    {
+      "path": "images/stock-026.jpg",
+      "use": true,
+      "tag": "coast"
+    },
+    {
+      "path": "images/stock-027.jpg",
+      "use": true,
+      "tag": "coast"
+    },
+    {
+      "path": "images/stock-028.jpg",
+      "use": true,
+      "tag": "coast"
+    },
+    {
+      "path": "images/stock-029.jpg",
+      "use": true,
+      "tag": "stars-cloud"
+    },
+    {
+      "path": "images/stock-030.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-031.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-032.jpg",
+      "use": true,
+      "tag": "clouds"
+    },
+    {
+      "path": "images/stock-033.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-034.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-035.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-036.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-037.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-038.jpg",
+      "use": true,
+      "tag": "lake-stars"
+    },
+    {
+      "path": "images/stock-039.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-040.jpg",
+      "use": true,
+      "tag": "stars-red"
+    },
+    {
+      "path": "images/stock-041.jpg",
+      "use": false,
+      "tag": "mosaic",
+      "why": "Irregular black mosaic edges; unsuitable footage framing"
+    },
+    {
+      "path": "images/stock-042.jpg",
+      "use": true,
+      "tag": "desert-stars"
+    },
+    {
+      "path": "images/stock-043.jpg",
+      "use": true,
+      "tag": "nebula"
+    },
+    {
+      "path": "images/stock-044.jpg",
+      "use": true,
+      "tag": "nebula"
+    },
+    {
+      "path": "images/stock-045.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-046.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-047.jpg",
+      "use": true,
+      "tag": "night-road"
+    },
+    {
+      "path": "images/stock-048.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-049.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-050.png",
+      "use": true,
+      "tag": "nebula"
+    },
+    {
+      "path": "images/stock-051.jpg",
+      "use": true,
+      "tag": "nebula"
+    },
+    {
+      "path": "images/stock-052.jpg",
+      "use": true,
+      "tag": "stars"
+    },
+    {
+      "path": "images/stock-053.jpg",
+      "use": true,
+      "tag": "nebula"
+    },
+    {
+      "path": "images/stock-054.jpg",
+      "use": true,
+      "tag": "building"
+    },
+    {
+      "path": "images/stock-055.jpg",
+      "use": true,
+      "tag": "mosque"
+    },
+    {
+      "path": "images/stock-056.jpg",
+      "use": true,
+      "tag": "mosque"
+    },
+    {
+      "path": "images/stock-057.jpg",
+      "use": true,
+      "tag": "mosque"
+    },
+    {
+      "path": "images/stock-058.jpg",
+      "use": true,
+      "tag": "mosque"
+    },
+    {
+      "path": "images/stock-059.jpg",
+      "use": true,
+      "tag": "mosque"
+    },
+    {
+      "path": "images/stock-060.jpg",
+      "use": true,
+      "tag": "mosque"
+    },
+    {
+      "path": "images/stock-061.jpg",
+      "use": true,
+      "tag": "woodpile"
+    },
+    {
+      "path": "images/stock-062.jpg",
+      "use": true,
+      "tag": "stone"
+    },
+    {
+      "path": "images/stock-063.jpg",
+      "use": true,
+      "tag": "stone"
+    },
+    {
+      "path": "images/stock-064.jpg",
+      "use": true,
+      "tag": "red-texture"
+    },
+    {
+      "path": "images/stock-065.jpg",
+      "use": true,
+      "tag": "wall-texture"
+    },
+    {
+      "path": "images/stock-066.jpg",
+      "use": true,
+      "tag": "checker-texture"
+    },
+    {
+      "path": "images/stock-067.jpg",
+      "use": true,
+      "tag": "stone"
+    },
+    {
+      "path": "images/stock-068.jpg",
+      "use": true,
+      "tag": "stone"
+    },
+    {
+      "path": "images/stock-069.jpg",
+      "use": true,
+      "tag": "grain"
+    },
+    {
+      "path": "images/stock-070.jpg",
+      "use": true,
+      "tag": "tile"
+    },
+    {
+      "path": "images/stock-071.jpg",
+      "use": true,
+      "tag": "brick"
+    },
+    {
+      "path": "images/stock-072.jpg",
+      "use": true,
+      "tag": "brick"
+    },
+    {
+      "path": "images/stock-073.jpg",
+      "use": true,
+      "tag": "stone"
+    },
+    {
+      "path": "images/stock-074.jpg",
+      "use": true,
+      "tag": "mosque"
+    },
+    {
+      "path": "images/stock-075.jpg",
+      "use": true,
+      "tag": "mosque"
+    },
+    {
+      "path": "images/stock-076.jpg",
+      "use": true,
+      "tag": "arch"
+    },
+    {
+      "path": "images/stock-077.jpg",
+      "use": true,
+      "tag": "alley"
+    },
+    {
+      "path": "images/stock-078.jpg",
+      "use": true,
+      "tag": "mosque"
+    },
+    {
+      "path": "images/stock-079.jpg",
+      "use": true,
+      "tag": "rooftops"
+    },
+    {
+      "path": "images/stock-080.jpg",
+      "use": true,
+      "tag": "mosque"
+    }
+  ],
+  "excludedNonPhotoPaths": [
+    "assets/generated/banner-1.png",
+    "assets/generated/banner-2.png",
+    "assets/generated/banner-3.png",
+    "assets/generated/end-screen-1.png",
+    "assets/generated/end-screen-2.png",
+    "assets/generated/end-screen-3.png",
+    "assets/generated/logo-1.png",
+    "assets/generated/logo-2.png",
+    "assets/generated/overlay-1.png",
+    "assets/generated/overlay-10.png",
+    "assets/generated/overlay-11.png",
+    "assets/generated/overlay-12.png",
+    "assets/generated/overlay-13.png",
+    "assets/generated/overlay-14.png",
+    "assets/generated/overlay-15.png",
+    "assets/generated/overlay-2.png",
+    "assets/generated/overlay-3.png",
+    "assets/generated/overlay-4.png",
+    "assets/generated/overlay-5.png",
+    "assets/generated/overlay-6.png",
+    "assets/generated/overlay-7.png",
+    "assets/generated/overlay-8.png",
+    "assets/generated/overlay-9.png",
+    "assets/generated/pattern-1.png",
+    "assets/generated/pattern-10.png",
+    "assets/generated/pattern-2.png",
+    "assets/generated/pattern-3.png",
+    "assets/generated/pattern-4.png",
+    "assets/generated/pattern-5.png",
+    "assets/generated/pattern-6.png",
+    "assets/generated/pattern-7.png",
+    "assets/generated/pattern-8.png",
+    "assets/generated/pattern-9.png",
+    "assets/generated/template-1.png",
+    "assets/generated/template-10.png",
+    "assets/generated/template-2.png",
+    "assets/generated/template-3.png",
+    "assets/generated/template-4.png",
+    "assets/generated/template-5.png",
+    "assets/generated/template-6.png",
+    "assets/generated/template-7.png",
+    "assets/generated/template-8.png",
+    "assets/generated/template-9.png",
+    "assets/previews/stock-001.jpg",
+    "assets/previews/stock-002.jpg",
+    "assets/previews/stock-003.jpg",
+    "assets/previews/stock-004.jpg",
+    "assets/previews/stock-005.jpg",
+    "assets/previews/stock-006.jpg",
+    "assets/previews/stock-007.jpg",
+    "assets/previews/stock-008.jpg",
+    "assets/previews/stock-009.jpg",
+    "assets/previews/stock-010.jpg",
+    "assets/previews/stock-011.jpg",
+    "assets/previews/stock-012.jpg",
+    "assets/previews/stock-013.jpg",
+    "assets/previews/stock-014.jpg",
+    "assets/previews/stock-015.jpg",
+    "assets/previews/stock-016.jpg",
+    "assets/previews/stock-017.jpg",
+    "assets/previews/stock-018.jpg",
+    "assets/previews/stock-019.jpg",
+    "assets/previews/stock-020.jpg",
+    "assets/previews/stock-021.jpg",
+    "assets/previews/stock-022.jpg",
+    "assets/previews/stock-023.jpg",
+    "assets/previews/stock-024.jpg",
+    "assets/previews/stock-025.jpg",
+    "assets/previews/stock-026.jpg",
+    "assets/previews/stock-027.jpg",
+    "assets/previews/stock-028.jpg",
+    "assets/previews/stock-029.jpg",
+    "assets/previews/stock-030.jpg",
+    "assets/previews/stock-031.jpg",
+    "assets/previews/stock-032.jpg",
+    "assets/previews/stock-033.jpg",
+    "assets/previews/stock-034.jpg",
+    "assets/previews/stock-035.jpg",
+    "assets/previews/stock-036.jpg",
+    "assets/previews/stock-037.jpg",
+    "assets/previews/stock-038.jpg",
+    "assets/previews/stock-039.jpg",
+    "assets/previews/stock-040.jpg",
+    "assets/previews/stock-041.jpg",
+    "assets/previews/stock-042.jpg",
+    "assets/previews/stock-043.jpg",
+    "assets/previews/stock-044.jpg",
+    "assets/previews/stock-045.jpg",
+    "assets/previews/stock-046.jpg",
+    "assets/previews/stock-047.jpg",
+    "assets/previews/stock-048.jpg",
+    "assets/previews/stock-049.jpg",
+    "assets/previews/stock-050.jpg",
+    "assets/previews/stock-051.jpg",
+    "assets/previews/stock-052.jpg",
+    "assets/previews/stock-053.jpg",
+    "assets/previews/stock-054.jpg",
+    "assets/previews/stock-055.jpg",
+    "assets/previews/stock-056.jpg",
+    "assets/previews/stock-057.jpg",
+    "assets/previews/stock-058.jpg",
+    "assets/previews/stock-059.jpg",
+    "assets/previews/stock-060.jpg",
+    "assets/previews/stock-061.jpg",
+    "assets/previews/stock-062.jpg",
+    "assets/previews/stock-063.jpg",
+    "assets/previews/stock-064.jpg",
+    "assets/previews/stock-065.jpg",
+    "assets/previews/stock-066.jpg",
+    "assets/previews/stock-067.jpg",
+    "assets/previews/stock-068.jpg",
+    "assets/previews/stock-069.jpg",
+    "assets/previews/stock-070.jpg",
+    "assets/previews/stock-071.jpg",
+    "assets/previews/stock-072.jpg",
+    "assets/previews/stock-073.jpg",
+    "assets/previews/stock-074.jpg",
+    "assets/previews/stock-075.jpg",
+    "assets/previews/stock-076.jpg",
+    "assets/previews/stock-077.jpg",
+    "assets/previews/stock-078.jpg",
+    "assets/previews/stock-079.jpg",
+    "assets/previews/stock-080.jpg",
+    "images/banner-1.png",
+    "images/banner-2.png",
+    "images/banner-3.png",
+    "images/end-screen-1.png",
+    "images/end-screen-2.png",
+    "images/end-screen-3.png",
+    "images/logo-1.png",
+    "images/logo-2.png",
+    "images/overlay-1.png",
+    "images/overlay-10.png",
+    "images/overlay-11.png",
+    "images/overlay-12.png",
+    "images/overlay-13.png",
+    "images/overlay-14.png",
+    "images/overlay-15.png",
+    "images/overlay-2.png",
+    "images/overlay-3.png",
+    "images/overlay-4.png",
+    "images/overlay-5.png",
+    "images/overlay-6.png",
+    "images/overlay-7.png",
+    "images/overlay-8.png",
+    "images/overlay-9.png",
+    "patterns/jaali-1.png",
+    "patterns/jaali-10.png",
+    "patterns/jaali-2.png",
+    "patterns/jaali-3.png",
+    "patterns/jaali-4.png",
+    "patterns/jaali-5.png",
+    "patterns/jaali-6.png",
+    "patterns/jaali-7.png",
+    "patterns/jaali-8.png",
+    "patterns/jaali-9.png"
+  ],
+  "unselectedSuitable": [
+    {
+      "path": "images/stock-005.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-009.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-017.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-018.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-019.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-020.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-039.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-057.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-058.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-059.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-063.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-065.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-066.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-067.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-068.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-070.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-071.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-072.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-073.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-074.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-075.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-076.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-078.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-079.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    },
+    {
+      "path": "images/stock-080.jpg",
+      "reason": "Surplus similar astronomy, architecture or texture; retained six clips per category"
+    }
+  ]
+}
